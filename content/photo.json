@@ -254,21 +254,21 @@
       "shape": "auto"
     }
   ],
-  "name": "[Your Name]",
-  "intro": "Every frame I keep is a trophy: shadows, streets, strangers and the things that move after midnight.",
-  "bio": "[Write a short bio. How you got into photography, what you hunt for, and what makes a shot worthy of the collection.]",
+  "name": "Dylan",
+  "intro": "I search for trophies to add to my collection.",
+  "bio": "I'm Dylan, a photographer in Southern California. I mostly shoot cosplay and portraits at anime conventions and on location around the area. I'm drawn to gothic, moody imagery, the kind that leaves you a little unsettled, and I'm still learning and trying new things with each shoot. I'm also studying film, and photography is a big part of how I practice lighting and composition. If you'd like to shoot together, get in touch.",
   "dossier": [
     {
       "label": "Weapon of Choice",
-      "value": "[Camera body]"
+      "value": "R10"
     },
     {
       "label": "Signature Lens",
-      "value": "[Favourite lens]"
+      "value": "30mm"
     },
     {
       "label": "Hunting Grounds",
-      "value": "[Favourite subjects / places]"
+      "value": "Studio Shoots"
     },
     {
       "label": "Active Hours",
@@ -276,11 +276,11 @@
     }
   ],
   "contact": {
-    "email": "photo@atenproductions.com",
+    "email": "atenedits@gmail.com",
     "socials": [
       {
-        "label": "Instagram",
-        "url": "https://www.instagram.com/"
+        "label": "@dylans_collection_page",
+        "url": "https://www.instagram.com/dylans_collection_page/"
       }
     ]
   },
